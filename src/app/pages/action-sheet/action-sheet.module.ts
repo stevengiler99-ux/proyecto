@@ -1,0 +1,18 @@
+import { NgModule } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { FormsModule } from '@angular/forms';
+import { IonicModule } from '@ionic/angular';
+import { ActionSheetPage } from './action-sheet.page';
+import { ActionSheetPageRoutingModule } from './action-sheet-routing.module';
+import { ComponentsModule } from 'src/app/components/components-module';
+@NgModule({
+imports: [
+CommonModule,
+FormsModule,
+IonicModule,
+ActionSheetPageRoutingModule,
+ComponentsModule
+],
+declarations: [ActionSheetPage]
+})
+export class ActionSheetPageModule { }
